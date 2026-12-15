@@ -39,7 +39,7 @@
     <g class="in d3" font-size="17" font-weight="600">
       <rect x="72" y="268" width="132" height="36" rx="18" fill="#fff" fill-opacity=".14"/><text x="138" y="292" text-anchor="middle">Ondernemer</text>
       <rect x="216" y="268" width="140" height="36" rx="18" fill="#fff" fill-opacity=".14"/><text x="286" y="292" text-anchor="middle">Docent NaSk</text>
-      <rect x="368" y="268" width="150" height="36" rx="18" fill="#fff" fill-opacity=".14"/><text x="443" y="292" text-anchor="middle">MSc TU Delft</text>
+      <rect x="368" y="268" width="200" height="36" rx="18" fill="#fff" fill-opacity=".14"/><text x="468" y="292" text-anchor="middle">Ex-Siemens engineer</text>
     </g>
   </g>
 </svg>
