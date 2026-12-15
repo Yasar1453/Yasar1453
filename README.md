@@ -2,14 +2,6 @@
   <img src="banner.svg?v=3" alt="Yasar Koçdaş. Ik bouw TestWisely: beter onderwijs door gerichte feedback na elke les, met een eigen getraind AI-model." width="100%">
 </p>
 
-<p align="center">
-  <a href="https://testwisely.nl"><img src="https://img.shields.io/badge/TestWisely-testwisely.nl-1f6fd6?style=for-the-badge&labelColor=0b1b3a" alt="TestWisely"></a>
-  <a href="https://ritteller.nl"><img src="https://img.shields.io/badge/Ritteller-ritteller.nl-14b8a6?style=for-the-badge&labelColor=0b1b3a" alt="Ritteller"></a>
-  <a href="https://github.com/TestWisely-s-War-Room"><img src="https://img.shields.io/badge/Team-TestWisely-5eead4?style=for-the-badge&logo=github&labelColor=0b1b3a" alt="Team TestWisely"></a>
-</p>
-
-<br>
-
 ## 🚀 Waar ik aan bouw
 
 <table>
@@ -67,4 +59,4 @@
 - Eén dag in de week sta ik als hobby voor de klas (NaSk). Zo zie ik zelf wat wel en niet werkt.
 - Ex-Siemens engineer.
 
-<p align="center"><sub>Het meeste werk staat in privé-repo's. Benieuwd? Kijk op <a href="https://testwisely.nl">testwisely.nl</a>.</sub></p>
+<p align="center"><sub>Het meeste werk staat in privé-repo's.</sub></p>
