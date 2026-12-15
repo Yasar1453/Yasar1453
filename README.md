@@ -32,10 +32,22 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <h4>⚡ Spaar Electra</h4>
+      <p>Elektrotechnisch installateur in Amsterdam. Website en urenregistratie-app.</p>
+      <a href="https://spaarelectra.nl">spaarelectra.nl</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏠 Studio Fuente</h4>
+      <p>Interieurshowroom in Amsterdam. Website met webwinkel.</p>
+      <a href="https://studiofuente.nl">studiofuente.nl</a>
+    </td>
+    <td width="33%" valign="top">
       <h4>🔧 Garage DéDé</h4>
       <p>Autogarage: onderhoud, diagnose en auto-elektronica.</p>
       <a href="https://garage-dede.nl">garage-dede.nl</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <h4>🛋️ Ideaal Meubel &amp; Vloer</h4>
       <p>Meubels en vloeren, met eigen beheeromgeving.</p>
@@ -45,6 +57,11 @@
       <h4>🚗 Verkeersschool M&amp;M</h4>
       <p>Rijschool met online aanmelden.</p>
       <a href="https://verkeersschool-mm.nl">verkeersschool-mm.nl</a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧾 Rijschool-facturen</h4>
+      <p>Simpele pagina om rijschoolfacturen te maken.</p>
+      <a href="https://yasar1453.github.io/rijschool-facturen/">yasar1453.github.io/rijschool-facturen</a>
     </td>
   </tr>
 </table>
