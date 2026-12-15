@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Yasar Koçdaş. Ik bouw TestWisely: digitaal toetsen en nakijken voor scholen." width="100%">
+  <img src="banner.svg?v=2" alt="Yasar Koçdaş. Ik bouw TestWisely: digitaal toetsen en nakijken voor scholen." width="100%">
 </p>
 
 <p align="center">
