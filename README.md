@@ -31,37 +31,27 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>⚡ Spaar Electra</h4>
       <p>Elektrotechnisch installateur in Amsterdam. Website en urenregistratie-app.</p>
       <a href="https://spaarelectra.nl">spaarelectra.nl</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🏠 Studio Fuente</h4>
       <p>Interieurshowroom in Amsterdam. Website met webwinkel.</p>
       <a href="https://studiofuente.nl">studiofuente.nl</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🔧 Garage DéDé</h4>
       <p>Autogarage: onderhoud, diagnose en auto-elektronica.</p>
       <a href="https://garage-dede.nl">garage-dede.nl</a>
     </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🛋️ Ideaal Meubel &amp; Vloer</h4>
-      <p>Meubels en vloeren, met eigen beheeromgeving.</p>
-      <a href="https://ideaalmeubel.nl">ideaalmeubel.nl</a>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🚗 Verkeersschool M&amp;M</h4>
       <p>Rijschool met online aanmelden.</p>
       <a href="https://verkeersschool-mm.nl">verkeersschool-mm.nl</a>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🧾 Rijschool-facturen</h4>
-      <p>Simpele pagina om rijschoolfacturen te maken.</p>
-      <a href="https://yasar1453.github.io/rijschool-facturen/">yasar1453.github.io/rijschool-facturen</a>
     </td>
   </tr>
 </table>
@@ -74,7 +64,7 @@
 
 ## 👨‍🏫 Naast het bouwen
 
-- Docent NaSk in het voortgezet onderwijs. Ik zie elke dag wat wel en niet werkt in de klas.
+- Eén dag in de week sta ik als hobby voor de klas (NaSk). Zo zie ik zelf wat wel en niet werkt.
 - Ex-Siemens engineer.
 
 <p align="center"><sub>Het meeste werk staat in privé-repo's. Benieuwd? Kijk op <a href="https://testwisely.nl">testwisely.nl</a>.</sub></p>
