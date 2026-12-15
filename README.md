@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg?v=2" alt="Yasar Koçdaş. Ik bouw TestWisely: digitaal toetsen en nakijken voor scholen." width="100%">
+  <img src="banner.svg?v=3" alt="Yasar Koçdaş. Ik bouw TestWisely: beter onderwijs door gerichte feedback na elke les, met een eigen getraind AI-model." width="100%">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📝 TestWisely</h3>
-      <p>Toetsplatform voor het voortgezet onderwijs. Docenten maken toetsen, leerlingen maken ze in een beveiligde omgeving op Windows en iPad, en het nakijken gaat een stuk sneller.</p>
+      <p>Beter onderwijs door gerichte feedback na elke les. Die feedback komt van een eigen AI-model dat speciaal voor het onderwijs is getraind.</p>
       <a href="https://testwisely.nl"><b>testwisely.nl →</b></a>
     </td>
     <td width="50%" valign="top">
