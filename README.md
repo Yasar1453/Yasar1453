@@ -40,6 +40,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://garage-dede.nl"><img src="logos/logo-dede.png" alt="Logo Garage DéDé" height="55"></a>
       <h4>🔧 Garage DéDé</h4>
       <p>Autogarage: onderhoud, diagnose en auto-elektronica.</p>
       <a href="https://garage-dede.nl">garage-dede.nl</a>
