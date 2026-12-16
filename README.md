@@ -61,9 +61,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/github-contribution-grid-snake.svg" />
-    <img alt="Een slang die mijn bijdragengrafiek opeet" src="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man die mijn bijdragengrafiek opeet" src="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
 

@@ -1,5 +1,5 @@
-# Maakt elke dag de slang die de bijdragengrafiek opeet (voor de README).
-name: slang-animatie
+# Maakt elke dag de Pac-Man die de bijdragengrafiek opeet (voor de README).
+name: pacman-animatie
 
 on:
   schedule:
@@ -15,13 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Maak de animatie (licht en donker)
-        uses: Platane/snk/svg-only@v3
+      - name: Maak de Pac-Man-animatie (licht en donker)
+        # vastgezet op een commit, zodat de actie niet ongemerkt kan veranderen
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
         with:
           github_user_name: Yasar1453
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          games: 'pacman'
       - name: Zet de bestanden op de branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
