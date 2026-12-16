@@ -59,4 +59,12 @@
 - Eén dag in de week sta ik als hobby voor de klas (NaSk). Zo zie ik zelf wat wel en niet werkt.
 - Ex-Siemens engineer.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/github-contribution-grid-snake.svg" />
+    <img alt="Een slang die mijn bijdragengrafiek opeet" src="https://raw.githubusercontent.com/Yasar1453/Yasar1453/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 <p align="center"><sub>Het meeste werk staat in privé-repo's.</sub></p>
