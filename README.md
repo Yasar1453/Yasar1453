@@ -7,11 +7,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://testwisely.nl"><img src="logos/logo-tw.png" alt="Logo TestWisely" height="55"></a>
       <h3>📝 TestWisely</h3>
       <p>Beter onderwijs door gerichte feedback na elke les. Die feedback komt van een eigen AI-model dat speciaal voor het onderwijs is getraind.</p>
       <a href="https://testwisely.nl"><b>testwisely.nl →</b></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://ritteller.nl"><img src="logos/logo-ritteller.png" alt="Logo Ritteller" height="55"></a>
       <h3>🚐 Ritteller</h3>
       <p>Rittenregistratie voor bedrijfsbusjes. Ritten bijhouden zonder gedoe, met een overzicht dat klopt voor de administratie.</p>
       <a href="https://ritteller.nl"><b>ritteller.nl →</b></a>
@@ -24,11 +26,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://spaarelectra.nl"><img src="logos/logo-spaar.png" alt="Logo Spaar Electra" height="55"></a>
       <h4>⚡ Spaar Electra</h4>
       <p>Elektrotechnisch installateur in Amsterdam. Website en urenregistratie-app.</p>
       <a href="https://spaarelectra.nl">spaarelectra.nl</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://studiofuente.nl"><img src="logos/logo-fuente.png" alt="Logo Studio Fuente" height="55"></a>
       <h4>🏠 Studio Fuente</h4>
       <p>Interieurshowroom in Amsterdam. Website met webwinkel.</p>
       <a href="https://studiofuente.nl">studiofuente.nl</a>
@@ -41,6 +45,7 @@
       <a href="https://garage-dede.nl">garage-dede.nl</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://verkeersschool-mm.nl"><img src="logos/logo-mm.png" alt="Logo Verkeersschool M&amp;M" height="55"></a>
       <h4>🚗 Verkeersschool M&amp;M</h4>
       <p>Rijschool met online aanmelden.</p>
       <a href="https://verkeersschool-mm.nl">verkeersschool-mm.nl</a>
