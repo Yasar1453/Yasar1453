@@ -54,6 +54,19 @@
   </tr>
 </table>
 
+## 🔬 Onderzoek
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Yasar1453/Taxbuspy-helmond"><img src="logos/logo-taxbuspy.png" alt="Logo TaxbusPy" height="55"></a>
+      <h4>TaxbusPy</h4>
+      <p>Simulatie van Wmo-vervoer voor gemeenten. Een aangepaste versie van FleetPy waarmee je scenario's voor taxibusvervoer kunt doorrekenen, getest op geanonimiseerde ritdata uit de regio Helmond.</p>
+      <a href="https://github.com/Yasar1453/Taxbuspy-helmond">Taxbuspy-helmond</a>
+    </td>
+  </tr>
+</table>
+
 ## 🧰 Waar ik mee werk
 
 <p align="center">
